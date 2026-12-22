@@ -494,7 +494,7 @@ tqdm==4.68.1
     #   openai
     #   sentence-transformers
     #   transformers
-transformers==5.10.2
+transformers==5.25.0
     # via
     #   nova-hunting
     #   sentence-transformers
